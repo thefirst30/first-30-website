@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The First 30//Founding Preview//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:founding-preview-20261209@thefirst30.com.au
+DTSTAMP:20261204T224500Z
+DTSTART:20261208T204500Z
+DTEND:20261208T211500Z
+SUMMARY:The First 30 | Founding Preview
+LOCATION:Level 1\, 180 George Street\, Sydney NSW 2000
+DESCRIPTION:Doors open at 7:35 am Sydney time. Your entry code will be
+  sent by SMS on Wednesday morning. Welcome and directions:
+  https://thefirst30.com.au/welcome/
+URL:https://thefirst30.com.au/welcome/
+END:VEVENT
+END:VCALENDAR
